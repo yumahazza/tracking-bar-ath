@@ -1,1 +1,5 @@
-BAR-ATH_tactical.mp4
+data/
+output/videos/
+models/*.pt
+__pycache__/
+.venv/
